@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jz</title>
+    <link rel="stylesheet" href="esa.css">
+    
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">About</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+
+    
+    <div class="slider">
+
+
+        <div class="list">
+
+            <div class="item">
+                <img src="gop9.jpg" alt="">
+
+                <div class="content">
+                    <div class="title">MAGIC SLIDER</div>
+                    <div class="type">FLOWER</div>
+                    <div class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti temporibus quis eum consequuntur voluptate quae doloribus distinctio. Possimus, sed recusandae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, aut.
+                    </div>
+                    <div class="button">
+                        <button>SEE MORE</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="gop8.jpg" alt="">
+
+                <div class="content">
+                    <div class="title">MAGIC SLIDER</div>
+                    <div class="type">NATURE</div>
+                    <div class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti temporibus quis eum consequuntur voluptate quae doloribus distinctio. Possimus, sed recusandae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, aut.
+                    </div>
+                    <div class="button">
+                        <button>SEE MORE</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="gop1.jpg" alt="">
+
+                <div class="content">
+                    <div class="title">MAGIC SLIDER</div>
+                    <div class="type">PLANT</div>
+                    <div class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti temporibus quis eum consequuntur voluptate quae doloribus distinctio. Possimus, sed recusandae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, aut.
+                    </div>
+                    <div class="button">
+                        <button>SEE MORE</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="gop5.jpg" alt="">
+
+                <div class="content">
+                    <div class="title">MAGIC SLIDER</div>
+                    <div class="type">NATURE</div>
+                    <div class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti temporibus quis eum consequuntur voluptate quae doloribus distinctio. Possimus, sed recusandae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, aut.
+                    </div>
+                    <div class="button">
+                        <button>SEE MORE</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="thumbnail">
+
+            <div class="item">
+                <img src="gop1.jpg" alt="">
+            </div>
+            <div class="item">
+                <img src="gop2.jpg" alt="">
+            </div>
+            <div class="item">
+                <img src="gop4.jpg" alt="">
+            </div>
+            <div class="item">
+                <img src="gop11.jpg" alt="">
+            </div>
+
+        </div>
+
+
+        <div class="nextPrevArrows">
+            <button class="prev"> < </button>
+            <button class="next"> > </button>
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <script>
+        
+    
+            let nex = document.querySelector('.next')//استدعاء
+            let pre = document.querySelector('.prev')
+            
+            let Slider = document.querySelector('.slider')
+            let SlidList = Slider.querySelector('.slider .list')//داخله
+            let Thumb = document.querySelector('.thumbnail')
+            let thumbIte = Thumb.querySelectorAll('.item')//داخله
+            
+            Thumb.appendChild(thumbIte[0])
+            
+            nex.onclick = function() {
+                moveSlider('next')
+            }
+            
+            pre.onclick = function() {
+                moveSlider('prev')
+            }
+            
+            
+            function moveSlider(as) {
+                let SlidIte = Slider.querySelectorAll('.item')
+            
+                if(as === 'next'){
+                    SlidList.appendChild(SlidIte[0])
+                    thumbnail.appendChild(thumbIte[0])
+                    Slider.classList.add('next')
+                }
+            }
+            
+    </script>
+</body>
+</html>
+    
+</body>
+</html>
